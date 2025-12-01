@@ -21,8 +21,3 @@ I also love the idea of reading mycelium electro-pulses and deploying smart pest
 
 I'm reading and working with Pearson and O'Reilly books to improve my skills and understanding of maths, Comp-Sci. and other subjects I enjoy!
 
-<img alt="my stats" align="left" src="https://github-readme-stats.vercel.app/api?username=RH1945&show_icons=true&theme=dracula" />
-
-<img alt="my commits" align="center" src="https://github-readme-stats.vercel.app/api?username=RH1945&commits_year=2025" />
-
-
